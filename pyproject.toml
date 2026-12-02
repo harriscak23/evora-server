@@ -16,8 +16,8 @@ dependencies = [
     "ambient-api>=1.5.7",
     "astrometry>=4.3.0",
     "sep>=1.4.1",
-    "matplotlib>=3.10.9",
-    "photutils>=3.0.0",
+    "matplotlib>=3.9.4",
+    "photutils>=1.11.0",
 ]
 
 [project.urls]
